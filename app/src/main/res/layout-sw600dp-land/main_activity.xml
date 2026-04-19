@@ -1,0 +1,154 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/main_background"
+    tools:context=".MainActivity">
+
+    <androidx.swiperefreshlayout.widget.SwipeRefreshLayout
+        android:id="@+id/swipeToRefresh"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent">
+
+            <LinearLayout
+                android:id="@+id/top_part"
+                android:layout_width="match_parent"
+                android:layout_height="60dp"
+                android:layout_marginTop="40dp"
+                android:orientation="horizontal"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toTopOf="parent">
+
+                <ImageButton
+                    android:id="@+id/buttonSettings"
+                    android:layout_width="@dimen/iconSizeMainActivity"
+                    android:layout_height="@dimen/iconSizeMainActivity"
+                    android:layout_gravity="start|center_vertical"
+                    android:layout_marginStart="25dp"
+                    android:background="?attr/selectableItemBackgroundBorderless"
+                    android:contentDescription="Settings"
+                    android:src="@drawable/ic_settings_tablet" />
+
+                <View
+                    android:layout_width="0dp"
+                    android:layout_height="0dp"
+                    android:layout_weight="1" />
+
+                <ImageView
+                    android:id="@+id/imageViewFavourite"
+                    android:layout_width="@dimen/iconSizeMainActivity"
+                    android:layout_height="@dimen/iconSizeMainActivity"
+                    android:layout_gravity="end|center_vertical"
+                    android:layout_marginEnd="35dp"
+                    android:contentDescription="Add location to favourites"
+                    android:src="@drawable/ic_heart_open" />
+
+            </LinearLayout>
+
+
+            <LinearLayout
+                android:id="@+id/mainViewContainer"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@id/top_part">
+
+                <LinearLayout
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="120dp"
+                    android:layout_marginTop="5dp"
+                    android:gravity="center"
+                    android:orientation="vertical">
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="5dp"
+                        android:orientation="horizontal">
+
+                        <TextView
+                            android:id="@+id/textViewCityName"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_marginStart="5dp"
+                            android:layout_marginEnd="5dp"
+                            android:text="City Name"
+                            android:textColor="@color/text_color"
+                            android:textSize="@dimen/textLocalizationSizeMainActivity"
+                            android:textStyle="bold" />
+
+                        <ImageView
+                            android:id="@+id/imageViewEdit"
+                            android:layout_width="50dp"
+                            android:layout_height="50dp"
+                            android:contentDescription="Edit city name"
+                            android:src="@drawable/ic_edit" />
+
+                    </LinearLayout>
+
+                    <TextView
+                        android:id="@+id/textViewDateTime"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="36dp"
+                        android:text="Date and Time"
+                        android:textColor="@color/text_color"
+                        android:textSize="@dimen/textSizeMainActivity" />
+
+                    <ImageView
+                        android:id="@+id/imageViewWeatherIcon"
+                        android:layout_width="@dimen/weatherIconSize"
+                        android:layout_height="@dimen/weatherIconSize"
+                        android:layout_marginTop="20dp"
+                        android:src="@drawable/ic_clear_sky" />
+
+                    <TextView
+                        android:id="@+id/textViewDescription"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="16dp"
+                        android:text="Description"
+                        android:textColor="@color/text_color"
+                        android:textSize="@dimen/textSizeMainActivity" />
+                </LinearLayout>
+            </LinearLayout>
+
+            <androidx.fragment.app.FragmentContainerView
+                android:id="@+id/basicFragmentContainer"
+                android:layout_width="0dp"
+                android:layout_height="0dp"
+                android:layout_marginStart="30dp"
+                app:layout_constraintBottom_toTopOf="@+id/forecastFragmentContainer"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintHorizontal_bias="0.0"
+                app:layout_constraintStart_toEndOf="@id/mainViewContainer"
+                app:layout_constraintTop_toBottomOf="@id/top_part"
+                app:layout_constraintVertical_bias="0.5" />
+
+            <androidx.fragment.app.FragmentContainerView
+                android:id="@+id/forecastFragmentContainer"
+                android:layout_marginStart="30dp"
+                android:layout_width="0dp"
+                android:layout_height="0dp"
+                app:layout_constraintBottom_toBottomOf="parent"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toEndOf="@id/mainViewContainer"
+                app:layout_constraintTop_toBottomOf="@id/basicFragmentContainer"
+                app:layout_constraintVertical_bias="0.5" />
+
+        </androidx.constraintlayout.widget.ConstraintLayout>
+    </androidx.swiperefreshlayout.widget.SwipeRefreshLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

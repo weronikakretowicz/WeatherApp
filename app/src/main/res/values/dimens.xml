@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!--SettingsActivity-->
+    <dimen name="textViewTitleSize">24sp</dimen>
+    <dimen name="textViewSize">16sp</dimen>
+    <dimen name="iconSize">24dp</dimen>
+    <dimen name="topMarginSize">8dp</dimen>
+    <dimen name="left_arrow_icon_size">34dp</dimen>
+    <dimen name="viewTitleHeight">60dp</dimen>
+
+<!--    MainActivity-->
+    <dimen name="textLocalizationSizeMainActivity">24sp</dimen>
+    <dimen name="textSizeMainActivity">16sp</dimen>
+    <dimen name="iconSizeMainActivity">24dp</dimen>
+    <dimen name="topMarginSizeMainActivity">8dp</dimen>
+    <dimen name="weatherIconSize">34dp</dimen>
+
+    <dimen name="textSizeItemFragments">18sp</dimen>
+    <dimen name="smallerTextSizeFragments">16sp</dimen>
+    <dimen name="weatherIconSizeForecastWeather">48dp</dimen>
+    <dimen name="marginItemForecastWeather">8dp</dimen>
+    <dimen name="marginTopBasicFragment">0dp</dimen>
+</resources>
